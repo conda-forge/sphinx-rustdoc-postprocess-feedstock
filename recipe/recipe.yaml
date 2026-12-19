@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sphinx-rustdoc-postprocess
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sphinx-rustdoc-postprocess/sphinx_rustdoc_postprocess-${{ version }}.tar.gz
-  sha256: 091cf42f660049e17c8632390a16267006800747b86635063fda02dbc5df6a94
+  sha256: d20d3a86d0f442d9492ae698bdadeb4da650d84eed8e5ab105565445bc161c09
 
 build:
   noarch: python
